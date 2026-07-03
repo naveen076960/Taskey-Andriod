@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CreateTaskActivity"
+    android:background="@color/white"
+
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginHorizontal="20dp"
+        >
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create a task"
+            android:textAlignment="center"
+            android:textSize="30dp"
+            android:fontFamily="@font/poppins_medium"
+            android:textColor="@color/black"
+            android:padding="20dp"/>
+
+    </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            >
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+
+        >
+
+        <ImageView
+            android:id="@+id/notification"
+            android:layout_width="150dp"
+            android:layout_height="100dp"
+            android:src="@drawable/task_back"
+            />
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/baseline_circle_notifications_2" />
+        <TextView
+            android:layout_width="100dp"
+            android:layout_height="20dp"
+            android:text="Notfication"
+            android:textColor="@color/white"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="70dp"
+            />
+
+        <Switch
+            android:id="@+id/switch_notfication"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="70dp"
+            android:layout_marginTop="30dp"
+            android:thumbTint="#FFEB3B" />
+
+
+    </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                >
+
+                <ImageView
+                    android:id="@+id/date"
+                    android:layout_width="150dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/task_back"
+                    />
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:padding="8dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:src="@drawable/calender_icon"
+                    android:background="@drawable/task_back_circle"/>
+
+                <TextView
+                    android:layout_width="100dp"
+                    android:layout_height="20dp"
+                    android:text="Due date"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="20dp"
+                    android:gravity="right"
+                    android:layout_marginLeft="35dp"
+                    />
+                <TextView
+                    android:layout_width="60dp"
+                    android:layout_height="20dp"
+                    android:text="June 15"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="40dp"
+                    android:gravity="right"
+                    android:layout_marginLeft="75dp"
+                    android:textSize="14dp"
+                    />
+
+            </RelativeLayout>
+
+        </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add a topic"
+            android:textSize="22dp"
+            android:fontFamily="@font/poppins_medium"
+            android:textColor="@color/black"
+            android:padding="10dp"
+            />
+        <EditText
+            android:id="@+id/editTextTextMultiLine2"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:ems="10"
+            android:gravity="start|top"
+            android:inputType="textMultiLine"
+            android:background="#61ADE0E6"
+            android:textColor="@color/black"/>
+
+
+    </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="More Details"
+                android:textSize="22dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/black"
+                android:padding="10dp"
+                />
+            <EditText
+                android:id="@+id/editTextTextMultiLine"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:ems="10"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:background="#61ADE0E6"
+                android:textColor="@color/black"/>
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Attachment"
+                android:textSize="22dp"
+                android:fontFamily="@font/poppins_medium"
+                android:textColor="@color/black"
+                android:padding="10dp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            >
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+
+                >
+
+                <ImageView
+                    android:id="@+id/location"
+                    android:layout_width="150dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/task_back"
+                    />
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:padding="5dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:src="@drawable/baseline_location_on_24"
+                    android:background="@drawable/task_back_circle"
+                    app:tint="@color/purple" />
+
+
+                <TextView
+                    android:layout_width="80dp"
+                    android:layout_height="40dp"
+                    android:text="Add Location"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="25dp"
+                    android:layout_marginLeft="80dp"
+                    />
+
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                >
+
+                <ImageView
+                    android:id="@+id/image"
+                    android:layout_width="150dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/task_back"
+                    />
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:padding="8dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:src="@drawable/image_icon"
+                    android:background="@drawable/task_back_circle"/>
+
+                <TextView
+                    android:layout_width="60dp"
+                    android:layout_height="40dp"
+                    android:text="Add
+                    image"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="25dp"
+                    android:gravity="left"
+                    android:layout_marginLeft="80dp"
+                    />
+
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        >
+
+        <Button
+            android:id="@+id/btn_creat_a_task"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Creat a Task"
+            android:textSize="22dp"
+            android:textColor="@color/black"
+            android:backgroundTint="#FFEB3B"/>
+
+
+    </LinearLayout>
+
+
+    </LinearLayout>
+
+
+</RelativeLayout>

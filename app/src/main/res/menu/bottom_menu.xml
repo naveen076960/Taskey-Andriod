@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    >
+
+    <item
+        android:id="@+id/home"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_filled_24"/>
+
+    <item
+        android:id="@+id/search"
+        android:title="Serach"
+        android:icon="@drawable/baseline_manage_search_24"/>
+
+
+    <item
+        android:id="@+id/add"
+        android:enabled="false"
+        android:title=""
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/tasks"
+        android:title="Tasks"
+        android:icon="@drawable/baseline_bookmark_24"/>
+
+    <item
+        android:id="@+id/notfication"
+        android:title="Notfication"
+        android:icon="@drawable/baseline_circle_notifications_24" />
+
+</menu>
